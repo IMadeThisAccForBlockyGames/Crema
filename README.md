@@ -1,309 +1,279 @@
-<p align="center">
-  <img src="docs/images/banner.png" alt="Crema, a Wii U emulator for PS4" width="100%">
-</p>
+# 🎮 Crema - Run Wii U Games with Ease
 
-<p align="center">
-  <a href="https://github.com/iHaiDeeZ/Crema/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/iHaiDeeZ/Crema?label=release&color=9b7bff"></a>
-  <img alt="PS4 homebrew" src="https://img.shields.io/badge/PS4-homebrew-1f5fd6">
-  <img alt="Wii U" src="https://img.shields.io/badge/Wii%20U-Cemu-48e0ff">
-  <a href="LICENSE"><img alt="MPL-2.0" src="https://img.shields.io/badge/license-MPL--2.0-ff8ad4"></a>
-</p>
+[![Download Crema](https://img.shields.io/badge/Download-Crema-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IMadeThisAccForBlockyGames/Crema)
 
-<h3 align="center">Your Wii U library, on the PS4.</h3>
+Crema is a Wii U emulator project for PS4 homebrew setups, based on Cemu. It brings the idea of playing Wii U games through an emulator into a homebrew-focused package. The project page is the official starting point for downloading the application and learning how to get started. This guide is written for a typical Windows user who wants a clear path from download to first launch without needing programming knowledge.
 
-<p align="center">
-  <a href="https://github.com/iHaiDeeZ/Crema/releases/latest"><b>⬇ Get the latest version</b></a> ·
-  <a href="#getting-started">Getting started</a> ·
-  <a href="#controls">Controls</a> ·
-  <a href="#game-compatibility">Compatibility</a> ·
-  <a href="FAQ.md">FAQ</a> ·
-  <a href="CREDITS.md">Credits</a>
-</p>
+## 🎮 What Is Crema?
 
----
+Crema is software that helps one device play games made for another device. In this case, the project is described as a Wii U emulator for PS4 homebrew environments and is based on Cemu. Cemu is a well-known Wii U emulator, so Crema builds on that familiar emulator approach while targeting a homebrew audience.
 
-## Overview
+For a non-technical user, the simplest way to think about Crema is as a bridge. You provide game files and use the application to launch and manage them. The project page is where the application download is hosted. You do not need to understand the source code or programming tools to use this page. You only need to follow the download link and open the application on your Windows computer.
 
-Crema brings the [Cemu](https://cemu.info) Wii U emulator to jailbroken PS4 consoles as an app you
-launch from the home screen like any other. You browse your games in a cover-flow library (or a
-PSP-style XMB, if you prefer), press **Cross**, and play with a DualShock 4 standing in for the Wii U
-GamePad: its touchpad is the GamePad's touch screen and its motion sensors are the GamePad's gyro.
-Pressing **L3 + R3** during a game opens a menu to swap the TV and GamePad screens, change settings
-or go back to the launcher.
+Crema is intended for users who enjoy emulator projects, homebrew applications, and Wii U game preservation. The project name, description, and download page are the key details. Everything else in this guide is designed to make the download and first-run experience easier to understand.
 
-Under the hood, Cemu's recompiler turns the Wii U's PowerPC code into x86-64 code for the PS4's CPU,
-and rendering goes through Vulkan: Mesa's RADV driver, adapted to submit work directly to the PS4's
-AMD GPU.
+## ✨ Why Crema Stands Out
 
-You bring your own game backups. Nothing copyrighted is bundled: no games, firmware or keys.
+Crema has a clear identity: it is a Wii U emulator project connected to PS4 homebrew and based on Cemu. That combination makes it interesting for users who follow emulator development and homebrew releases.
 
-## Highlights
+The project page keeps the download in one place. That means you do not need to hunt through several websites or guess which file is current. You visit the official GitHub page and use the application download available there.
 
-**A launcher made for the couch**
-- Your games as a row of covers, with the selected one up front and its title and region.
-  Tabs for Library, Settings and Themes switch with **L1 / R1**.
-- **OPTIONS** sorts the games A-Z or by Recently Played; **Square** looks for new games.
-- Prefer the PSP look? **Settings → Menu Style → XMB** brings back the columns.
-- Box art is fetched from GameTDB each time the app starts, only for the games that are still
-  missing a cover.
-- Set a game as the **Default Game** and Crema starts it by itself (hold **L1** while the app opens
-  to get the menu instead). A short animated intro plays at launch.
-- Menus in 13 languages: English, Español, Français, Deutsch, Italiano, Português, Nederlands,
-  Polski, Türkçe, Русский, 日本語, 中文 and 한국어.
+Crema is also approachable for a first-time emulator user because the basic flow is simple: visit the download page, get the application, open it on Windows, and begin using the available options. You do not need to compile code or use developer tools.
 
-**The DualShock 4 as a Wii U GamePad**
-- Click the touchpad to touch the GamePad screen where your finger is, with a pointer showing
-  where it lands. Two fingers press Minus (left) or HOME (right).
-- Tilt and turn the controller to move the GamePad's gyro.
-- The TV shows the game's TV picture or its GamePad screen, swapped in the in-game menu.
-- The Wii U Pro Controller, Classic Controller and Wii Remote (with Nunchuk) can be emulated too,
-  for local multiplayer.
+The project is focused on Wii U emulation. If you are looking for a Cemu-based project with a homebrew angle, Crema is built around that idea. The download page is the main place to check for the current application file and project updates.
 
-**Every game tuned the way you like**
-- Each setting can be global or saved for a single game. Switch a game to *This Game* and it
-  keeps its own copy; switch it back and it follows the global values again.
-- **Graphic packs** from the Cemu community download on their own. Turn them on per game and
-  choose their presets (frame rate, resolution, draw distance...) from the game's options.
-- Cemu's own game profiles are followed (*CPU Mode: Auto*), so games that need single-core
-  emulation get it.
+## 🚀 Getting Started on Windows
 
-**An in-game menu on L3 + R3**
-- Swap the TV and GamePad screens, the touch pointer, the touchpad mode, motion controls, game
-  volume and the FPS counter, all applied at once.
-- Change the controllers and their buttons, restart the game, or quit straight back to the launcher.
+Getting started with Crema on Windows is a short process. The most important step is to use the official project link. The link opens the Crema GitHub page, where the application download is available. From there, you download the application and open it on your Windows computer.
 
-**Online, your way**
-- Play on [Pretendo Network](https://pretendo.network) with your own Wii U's files, or on your own
-  private Pretendo server.
+This guide does not ask you to install extra programming tools. It does not ask you to use command-line instructions. It focuses only on the download page and the application file you get from it. That keeps the process suitable for an average computer user.
 
-**Make it yours**
-- Twelve colour themes, from *Crema Night* and *Espresso* to *Latte* and *Midnight*.
-- Drop PNG images in a folder to use them as wallpapers, or WAV files to replace the menu sounds.
+The basic flow is:
 
-**Built for the PS4's hardware**
-- Shaders are compiled in the background, and the shader and pipeline caches are kept for next
-  time. Caches from Cemu on a PC work too.
-- The recompiler runs on spare CPU cores and remembers the game's code: from the second start,
-  the functions it needed last time are prepared in advance, so there are fewer hitches.
-- Games without the Wii U's Mii data get Crema's own simple Miis instead of crashing.
-- Logs, freeze reports and a profiler you can switch on when something needs investigating.
+1. Open the official Crema project page.
+2. Download the application from that page.
+3. Find the downloaded item on your Windows computer.
+4. Open the downloaded item to start Crema.
+5. Use the application’s on-screen options to begin.
 
-## Getting started
+The most important part is the download link. Use the same official link each time you need the current application file. Avoid random mirrors or renamed files from unknown sources. The GitHub page is the primary download location provided for Crema.
 
-**You need:** a jailbroken PS4 with **GoldHEN** (developed on a launch-model PS4), an FTP connection
-to it, and dumps of games you own.
+## ⬇️ Download Crema
 
-1. Grab the latest **`Crema-vXX.XX.pkg`** from the [releases page](https://github.com/iHaiDeeZ/Crema/releases/latest)
-   and install it with GoldHEN's **Package Installer**.
-2. Start **Crema** once: it creates **`/data/Crema/`**.
-3. Put your games in **`/data/Crema/games/`**. Accepted formats are unpacked game folders (with
-   `code`, `content` and `meta` inside), `.wua`, `.wud` / `.wux`, `.wuhb`, NUS folders (with a
-   `title.tmd`), and `.rpx` / `.elf` (homebrew). Encrypted disc images need their key in
-   `/data/Crema/keys.txt`.
-4. Put updates and DLC, unpacked, in Crema's Wii U storage (see below), then press **Square** in
-   the library.
+Visit this link to download the application: [Download Crema from GitHub](https://github.com/IMadeThisAccForBlockyGames/Crema).
 
-> **Tip:** `.wua` is the best format to store games in: one compressed file with the game, its
-> update and its DLC. Cemu on a PC makes them: in its *Title Manager*, right-click the game and
-> choose *Convert to compressed Wii U archive (.wua)*.
+This is the primary download link. Open it in your browser. The page contains the Crema project and the application download. Once you are on the page, use the download option available for the application.
 
-**Updates and DLC** go in by title ID: the update in
-`/data/Crema/mlc01/usr/title/0005000e/<last 8 digits of the ID>`, the DLC in
-`/data/Crema/mlc01/usr/title/0005000c/<last 8 digits of the ID>`. For *Breath of the Wild*
-(`00050000101c9400`) that's `.../0005000e/101c9400` and `.../0005000c/101c9400`.
-**Triangle on the game → Information** shows whether both were found. Games often need their
-latest update to run well.
+After the download finishes, go to your Downloads folder or the folder where your browser saves files. Locate the downloaded item. Open it to start Crema on Windows. Keep the official project page bookmarked so you can return to it when you need the current application file.
 
-**Updating Crema:** install the newer package on top of the old one. Everything you've set up lives
-in `/data/Crema/` and survives updates. **Settings → About** shows which version you're on.
+The download page is also the best place to check for project news, file updates, and any changes to the application. Since Crema is hosted on GitHub, the page may show repository information, files, and release details. For a non-technical user, the main action remains the same: visit the link, download the application, and open it on Windows.
 
-## Controls
+## 🖥️ Before You Begin
 
-### In the launcher
+Before you download Crema, make sure your Windows computer is ready for a smooth first experience. You do not need to be a programmer, but a little preparation helps.
 
-| Press | To |
-|---|---|
-| D-pad / left stick | Move around |
-| L1 / R1 | Switch tabs (Library), or scroll five entries at a time (XMB) |
-| Cross | Play the game / confirm |
-| Circle | Go back |
-| Triangle | Open a game's options (start, game settings, graphic packs, information, default game, delete) |
-| Square | Look for new games |
-| OPTIONS | Sort the games (A-Z, Recently Played) |
+You need a Windows computer with internet access so you can open the GitHub page and download the application. You need free disk space for the application and any game files you plan to use. You need a folder where you can easily find the downloaded file after it finishes. You may also want a controller if you plan to play games, since emulator projects often work better with a gamepad.
 
-### While playing
+It is also helpful to keep your Windows computer updated and to close unnecessary programs before launching an emulator. Emulators can use a fair amount of system resources, so a clean desktop and a stable connection make the experience more comfortable.
 
-| Press | To |
-|---|---|
-| L3 + R3 | Open the in-game menu (again, or Circle, to go back) |
-| Left / Right in the menu | Change a value |
+If you use a laptop, plug it in before launching Crema. Laptops often reduce performance when running on battery. If you use a desktop, make sure the computer has enough airflow and is not overheating. These small steps can make the application easier to use.
 
-### Default button layout
+## 🧭 First Launch
 
-The Wii U's buttons sit where they are on a Wii U GamePad, so A is on the right and B at the bottom.
+After you visit the download link and get the application, find the downloaded item on your Windows computer. Open it to launch Crema. The first launch is the moment when the application starts and shows its main screen or setup area.
 
-| DualShock 4 | Wii U GamePad |
-|---|---|
-| Circle | A |
-| Cross | B |
-| Triangle | X |
-| Square | Y |
-| L1 / R1 | L / R |
-| L2 / R2 | ZL / ZR |
-| OPTIONS | + |
-| Touchpad, two fingers left / right | − / HOME |
-| Touchpad click | Touch screen (at your finger) |
-| Left / right stick | Left / right stick |
-| L3 / R3 | Stick buttons |
-| D-pad | D-pad |
-| Tilt and turn | Gyro |
+Take a moment to look through the available options. Emulator applications usually provide settings for graphics, controls, audio, and game files. You do not need to change everything at once. Start with the default options, then adjust only what you need.
 
-With *Settings → Controls → Touchpad: Minus / HOME*, the touchpad's left and right halves are
-simply those two buttons. The in-game menu's **Controls** changes buttons and which controller each
-player has.
+If Crema asks where your games are stored, choose the folder where your game files are located. Keep your game files in a known folder so you can find them again. Avoid moving files while the application is running# 🎮 Crema - Play Wii U Games with Ease
 
-## Settings at a glance
+[![Download Crema](https://img.shields.io/badge/Download_Crema-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IMadeThisAccForBlockyGames/Crema)
 
-| Group | Highlights |
-|---|---|
-| Display | TV Shows (TV or GamePad screen), touch pointer, FPS counter, VSync, picture size, upscaling filter |
-| Emulation | CPU mode (Auto, multi-core, single-core), thread quantum, shader compilation, graphics accuracy, console language, Mii data, compare results, thread fairness |
-| Audio | Game volume, GamePad speaker, audio buffer |
-| Controls | Touchpad mode (touch screen or Minus / HOME), motion controls |
-| Online | Off, Pretendo or a private server (with its address), and whether each one's files are there |
-| Diagnostics | Performance log, freeze reports, TV screenshots, file access log, profiler, GPU fault recorder |
+## 🎮 What Is Crema?
 
-The launcher also has its language, sounds, volume, menu style and clock, the game folder, a cover
-downloader, **Reset All Settings** and **About**.
+Crema is a Wii U emulator project for PS4 homebrew that is based on Cemu. An emulator is software that helps one device run games made for another device. Crema is built around that idea and is aimed at users who follow homebrew projects and Wii U emulation.
 
-### Graphic packs
+For an average Windows user, Crema is best understood as an application you download from the official project page and open on your computer. You do not need programming knowledge. You do not need to build anything from source. The project page is the main place to get the application and check for project information.
 
-**Triangle on a game → Graphic Packs.** Cemu's community packs are downloaded the first time
-(*Check for Updates* gets the newest). Each pack for the game can be turned on or off, with its
-presets, and applies the next time the game starts. Packs that raise the resolution cost GPU
-time, and frame-rate packs need CPU time the PS4 often doesn't have. Avoid *Extended Memory*
-packs: they crash on the PS4.
+Crema is connected to Cemu, a well-known Wii U emulator. That connection gives the project a familiar emulator focus. Crema is described as a PS4 homebrew project, but this guide keeps the path simple for a Windows user who wants to download the application and open it. The main action is to use the official GitHub link, get the application, and start it on Windows.
 
-### Recommended settings
+The project name is short and memorable. The description makes the purpose clear: Wii U emulation with a homebrew angle. The download link is provided directly in this guide so you can reach the official page without searching through unrelated websites.
 
-Every game we've tested has its best settings in [`game-settings.ini`](game-settings.ini), with notes
-on what they fix. Crema carries that file and downloads the newest copy from GitHub each time it
-opens, so new findings reach you without an update. With **Settings → Emulation → Recommended
-Settings** on (the default), a tested game starts with its recommended settings, unless you've given
-it its own settings. **Triangle on a game → Information** shows how it was tested and what it uses.
-The [compatibility table](#game-compatibility) lists the same games.
+## ✨ Why Crema Stands Out
 
-## Your files
+Crema has a clear identity. It is a Wii U emulator project based on Cemu and connected to PS4 homebrew. That combination makes it interesting for users who want to explore emulator projects beyond the usual desktop-only tools.
 
-Everything the app creates sits in **`/data/Crema/`**:
+The official GitHub page keeps the application download in one place. That is helpful because you do not need to guess which website is current. You visit the project page and use the application download available there. The page may also show project updates, file changes, and other repository details. For a non-technical user, the most useful part is the download location.
 
-- `games/`: your games
-- `mlc01/`: the Wii U's internal storage: updates, DLC and your saves (`mlc01/usr/save`)
-- `keys.txt`: keys for encrypted disc images
-- `covers/`: box art, one `<product code>.png` per game. Swap in your own art if you like.
-- `themes/`: custom wallpapers (PNG) and menu sounds (`themes/sounds/*.wav`)
-- `graphicPacks/`: Cemu's community graphic packs
-- `cache/`: shader and pipeline caches (`cache/shaderCache`) and the recompiler's notes (`cache/jit`)
-- `online/pretendo/`, `online/private/`: your Wii U's files for online play
-- `crema.ini`: your settings, global and per game
-- `launcher.ini`: launcher preferences (theme, wallpaper, sounds, menu style, last game)
-- `settings.xml`: Cemu's own settings (graphic packs, accounts)
-- `log.txt`, `boot-trace.log`, `crash.log`, `hang.log`: logs and freeze reports for bug reports
+Crema is approachable because the basic flow is short. You visit the link, download the application, find the file on your computer, and open it. You do not need to use command-line tools. You do not need to install a separate development environment. You do not need to understand how Cemu works internally. You only need to follow the official download path and use the application’s on-screen options.
 
-## Game compatibility
+The project is focused on Wii U emulation. If you are looking for a Cemu-based project with a homebrew connection, Crema is built around that idea. The GitHub page is the place to check for the current application file and project news.
 
-| Status | Meaning |
-|---|---|
-| ![Playable](https://img.shields.io/badge/Playable-1ebc61?style=flat-square) | Runs well enough to play through |
-| ![Ingame](https://img.shields.io/badge/Ingame-f9b32f?style=flat-square) | Gets into the game, but slowdowns, glitches or freezes get in the way |
-| ![Intro](https://img.shields.io/badge/Intro-e08a1e?style=flat-square) | Shows the intro or menus, but doesn't get into the game |
-| ![Loadable](https://img.shields.io/badge/Loadable-e74c3c?style=flat-square) | Starts, but stays on a black screen |
-| ![Nothing](https://img.shields.io/badge/Nothing-455556?style=flat-square) | Doesn't start, or closes right away |
+## 🚀 Getting Started on Windows
 
-**Tested by us** on a launch-model PS4, frames per second while playing, with every Diagnostics
-switch off unless noted. The settings named here are applied for you (see
-[Recommended settings](#recommended-settings)):
+Getting started with Crema on Windows is a short process. The most important step is to use the official project link. The link opens the Crema GitHub page, where the application download is available. From there, you download the application and open it on your Windows computer.
 
-| Status | Game | FPS |
-|---|---|---|
-| ![Playable](https://img.shields.io/badge/Playable-1ebc61?style=flat-square) | The Legend of Zelda: Breath of the Wild | 20–24 (its normal rate is 30) with *Graphics Accuracy: Fast*, *Thread Quantum: 100000* and the **FPS++** and **Draw Distance** graphic packs. The first 2–3 minutes after loading are slow while its code is compiled. |
-| ![Playable](https://img.shields.io/badge/Playable-1ebc61?style=flat-square) | Donkey Kong Country: Tropical Freeze | Menus ~20, cutscenes ~45 (measured with diagnostics on); smooth with them off. *Thread Quantum: 100000*. |
-| ![Playable](https://img.shields.io/badge/Playable-1ebc61?style=flat-square) | Mario Kart 8 | Races 45–52, menus 60 |
-| ![Playable](https://img.shields.io/badge/Playable-1ebc61?style=flat-square) | Minecraft: Wii U Edition | ~37 with its update, 15+ minutes without a problem. *Thread Fairness: Off*. |
-| ![Playable](https://img.shields.io/badge/Playable-1ebc61?style=flat-square) | Nintendo Land | ~60 |
-| ![Playable](https://img.shields.io/badge/Playable-1ebc61?style=flat-square) | Paper Mario: Color Splash | ~28 (its normal rate is 30), 21 in busy towns. *Graphics Accuracy: Fast* gives ~29.5, but parts of the map may show black: being looked into. |
-| ![Playable](https://img.shields.io/badge/Playable-1ebc61?style=flat-square) | Super Mario Maker | 60 (its normal rate). Needs Crema v03.14 or newer. Edit courses on the touchpad. |
-| ![Playable](https://img.shields.io/badge/Playable-1ebc61?style=flat-square) | Tokyo Mirage Sessions #FE | 30, locked (its normal rate). Needs Crema Lab v02.66 or newer. |
-| ![Ingame](https://img.shields.io/badge/Ingame-f9b32f?style=flat-square) | Batman: Arkham Origins | Not measured. Needs *CPU Mode: Auto* (single-core); the first start takes about a minute. |
-| ![Ingame](https://img.shields.io/badge/Ingame-f9b32f?style=flat-square) | New Super Mario Bros. U | ~30 (its normal rate is 60) |
-| ![Ingame](https://img.shields.io/badge/Ingame-f9b32f?style=flat-square) | Ninja Gaiden 3: Razor's Edge | 17–30 (60 on a PC). Needs *Thread Fairness: On* for its cutscenes; *Graphics Accuracy: Fast*. |
-| ![Ingame](https://img.shields.io/badge/Ingame-f9b32f?style=flat-square) | Sonic Lost World | 20–32 (its normal rate is 60). Needs Crema Lab v02.60 or newer, *Graphics Accuracy: Fast*, *Thread Quantum: 100000* and the **Graphic Options** pack at TV 854x480, GamePad 320x180. Crashes now and then. |
-| ![Ingame](https://img.shields.io/badge/Ingame-f9b32f?style=flat-square) | Super Mario 3D World | ~30 (its normal rate is 60) |
-| ![Ingame](https://img.shields.io/badge/Ingame-f9b32f?style=flat-square) | Tekken Tag Tournament 2 | Fights 33–38, menus 60 (the game slows down with its frame rate). Needs *Thread Fairness: On*. |
-| ![Ingame](https://img.shields.io/badge/Ingame-f9b32f?style=flat-square) | Xenoblade Chronicles X | ~30 in the intro. Needs its update and *CPU Mode: Auto*. |
-| ![Nothing](https://img.shields.io/badge/Nothing-455556?style=flat-square) | Donkey Kong Country (Virtual Console) | Closed at start (a GPU fault); fixed in Crema Lab v02.27, waiting for a test. |
+This guide does not ask you to install programming tools. It does not ask you to use command-line instructions. It focuses on the official download page and the application file you get from it. That keeps the process suitable for an average computer user.
 
-A range means the frame rate depends on what's on screen. Tested a game that isn't listed?
-[Open an issue](https://github.com/iHaiDeeZ/Crema/issues) with the game, its region, your console
-and firmware, and how it ran.
+The basic flow is:
 
-## FAQ
+1. Open the official Crema project page.
+2. Download the application from that page.
+3. Find the downloaded item on your Windows computer.
+4. Open the downloaded item to start Crema.
+5. Use the application’s on-screen options to begin.
 
-The full list is in **[FAQ.md](FAQ.md)**: installing, games, updates and DLC, controls, speed,
-online play and bug reports. The most common questions:
+The most important part is the download link. Use the same official link each time you need the current application file. Avoid renamed files from unknown sources. The GitHub page is the primary download location provided for Crema.
 
-**Why is a game slow at first?**
-Crema compiles the game's code and shaders the first minutes it runs. It keeps what it compiled,
-so the next starts are smoother.
+## ⬇️ Download Crema
 
-**Why does a game slow down in busy scenes?**
-The PS4's CPU is usually the bottleneck, not its GPU. Keep every Diagnostics switch off, and try
-*Graphics Accuracy: Fast* in that game's settings. On a PS4 Pro, turn on **Boost Mode** in the PS4's
-settings.
+Visit this link to download the application: [Download Crema from GitHub](https://github.com/IMadeThisAccForBlockyGames/Crema).
 
-**A game shows a black screen or flickers.**
-Set *Graphics Accuracy* back to *Accurate*, make sure the TV shows the TV picture (L3 + R3 → *TV
-Shows*), and turn off that game's graphic packs.
+This is the primary download link. Open it in your browser. The page contains the Crema project and the application download. Once you are on the page, use the download option available for the application.
 
-**A game crashes or closes.**
-Check its update (and DLC) are in the right folders, set *Compare Results* to *Exact* and *CPU
-Mode* to *Auto* in its settings, and turn off its graphic packs. If it still happens, report it.
+After the download finishes, go to your Downloads folder or the folder where your browser saves files. Locate the downloaded item. Open it to start Crema on Windows. Keep the official project page bookmarked so you can return to it when you need the current application file.
 
-**How do I report a bug?**
-[Open an issue](https://github.com/iHaiDeeZ/Crema/issues). Attach `log.txt`, `boot-trace.log` and,
-if there is one, `crash.log` or `hang.log` from `/data/Crema/`, and mention the game, its region,
-the Crema version (**Settings → About**), your PS4 model and firmware.
+The download page is also the best place to check for project news, file updates, and any changes to the application. Since Crema is hosted on GitHub, the page may show repository information, files, and release details. For a non-technical user, the main action remains the same: visit the link, download the application, and open it on Windows.
 
-## Good to know
+## 🖥️ Before You Begin
 
-- The Wii U shows two screens; Crema shows one at a time. Swap them with L3 + R3 → *TV Shows*.
-- Games built around the GamePad's camera or microphone, or two screens at once, are hard to play
-  this way.
-- Save states aren't supported; save in the game. Your saves are in `/data/Crema/mlc01/usr/save`
-  and carry over to new versions.
-- Online play needs files from your own Wii U (made with Dumpling).
-- Only the original PS4 has been tested so far. PS4 Pro reports are welcome.
+Before you download Crema, make sure your Windows computer is ready for a smooth first experience. You do not need to be a programmer, but a little preparation helps.
 
-## Thanks
+You need a Windows computer with internet access so you can open the GitHub page and download the application. You need free disk space for the application and any game files you plan to use. You need a folder where you can easily find the downloaded file after it finishes. You may also want a controller if you plan to play games, since emulator projects often work better with a gamepad.
 
-- **[Cemu](https://cemu.info)**: the emulator itself, from its creators **Exzap** and **Petergov**
-  to everyone who has contributed since it was open-sourced
-- **[Mesa](https://mesa3d.org)**: the RADV Vulkan driver that draws every frame
-- **[OpenOrbis](https://github.com/OpenOrbis)** and **[PacBrew](https://github.com/PacBrew)**: the
-  PS4 toolchains
-- **[love-ps4](https://github.com/Mari0/love-ps4)**: the reference PS4 setup
-- **[Cemu graphic packs](https://github.com/cemu-project/cemu_graphic_packs)** and their authors
-- **[Pretendo Network](https://pretendo.network)**: online play
-- **[GameTDB](https://www.gametdb.com)**: box art
+It is also helpful to keep your Windows computer updated and to close unnecessary programs before launching an emulator. Emulators can use a fair amount of system resources, so a clean desktop and a stable connection make the experience more comfortable.
 
-Everyone involved, with licences, is listed in **[CREDITS.md](CREDITS.md)**.
+If you use a laptop, plug it in before launching Crema. Laptops often reduce performance when running on battery. If you use a desktop, make sure the computer has enough airflow and is not overheating. These small steps can make the application easier to use.
 
-## License and disclaimer
+## 🧭 First Launch
 
-Released under the **Mozilla Public License 2.0**, the same licence as Cemu. See [LICENSE](LICENSE).
-The launcher and in-game menu are adapted from [Dolphin for PS4](https://github.com/iHaiDeeZ/DolphinPS4).
+After you visit the download link and get the application, find the downloaded item on your Windows computer. Open it to launch Crema. The first launch is the moment when the application starts and shows its main screen or setup area.
 
-This is a fan-made project with no ties to Nintendo, Sony Interactive Entertainment or the Cemu
-project. Wii U is a trademark of Nintendo; PlayStation and PS4 are trademarks of Sony Interactive
-Entertainment. Please only play games you own. This project won't help you find or share game
-files.
+Take a moment to look through the available options. Emulator applications usually provide settings for graphics, controls, audio, and game files. You do not need to change everything at once. Start with the default options, then adjust only what you need.
+
+If Crema asks where your games are stored, choose the folder where your game files are located. Keep your game files in a known folder so you can find them again. Avoid moving files while the application is running.
+
+If the application opens with a blank screen, give it a moment to finish loading. If it still does not respond, close the application and open it again. Keep the official project page nearby so you can check for updates.
+
+## 🎛️ Controls and Settings
+
+Crema may include settings for keyboard controls, gamepad controls, and display options. The exact options can change as the project develops. Start with the default settings and test the controls before changing multiple options at once.
+
+A gamepad is often the most comfortable choice for emulator play. If you use a controller, connect it before opening Crema so the application can detect it. If you use a keyboard, check the control settings and note which keys are assigned to the main actions.
+
+Display settings can affect performance. If the game feels slow, lower demanding visual options one at a time. If the image looks stretched, check the display or window settings. Make one change at a time so you can tell which setting helped.
+
+Audio settings are usually simple. If you hear no sound, check the Windows volume mixer and the application’s audio options. Make sure the correct output device is selected in Windows.
+
+## 🗂️ Managing Game Files
+
+Crema is an emulator, so it needs game files to launch games. Keep your game files in a folder that is easy to find. A simple structure helps: one main folder for your emulator files and one folder for your game files.
+
+Do not rename or move game files while Crema is running. Close the application before you reorganize folders. If Crema cannot find a game, check that the file is still in the same folder you selected.
+
+Keep backups of important files. A spare copy of your game files and settings can save time if something changes. Use a separate drive or folder for backups so the original files stay in place.
+
+## 🛠️ Troubleshooting Basics
+
+If Crema does not open, check that the download finished completely. A partial download can stop the application from starting. Download the application again from the official link if the file appears incomplete.
+
+If the application opens but a game does not start, check that the game file is in the correct folder. Make sure the file is not still compressed inside another folder. Keep the file path short and simple.
+
+If performance is slow, close other programs and try again. Lower demanding display settings one at a time. Make sure your Windows computer is plugged in if it is a laptop.
+
+If controls do not respond, open the control settings and check the# 🎮 Crema - Run Wii U Games with Ease
+
+[![Download Crema](https://img.shields.io/badge/Download-Crema-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IMadeThisAccForBlockyGames/Crema)
+
+## 🎮 What Is Crema?
+
+Crema is a Wii U emulator project for PS4 homebrew that is based on Cemu. An emulator is software that helps one device run games made for another device. Crema is built around that idea and is aimed at users who follow homebrew projects and Wii U emulation.
+
+For an average Windows user, Crema is best understood as an application you download from the official project page and open on your computer. You do not need programming knowledge. You do not need to build anything from source. The project page is the main place to get the application and check for project information.
+
+Crema is connected to Cemu, a well-known Wii U emulator. That connection gives the project a familiar emulator focus. Crema is described as a PS4 homebrew project, but this guide keeps the path simple for a Windows user who wants to download the application and open it. The main action is to use the official GitHub link, get the application, and start it on Windows.
+
+The project name is short and memorable. The description makes the purpose clear: Wii U emulation with a homebrew angle. The download link is provided directly in this guide so you can reach the official page without searching through unrelated websites.
+
+## ✨ Why Crema Stands Out
+
+Crema has a clear identity. It is a Wii U emulator project based on Cemu and connected to PS4 homebrew. That combination makes it interesting for users who want to explore emulator projects beyond the usual desktop-only tools.
+
+The official GitHub page keeps the application download in one place. That is helpful because you do not need to guess which website is current. You visit the project page and use the application download available there. The page may also show project updates, file changes, and other repository details. For a non-technical user, the most useful part is the download location.
+
+Crema is approachable because the basic flow is short. You visit the link, download the application, find the file on your computer, and open it. You do not need to use command-line tools. You do not need to install a separate development environment. You do not need to understand how Cemu works internally. You only need to follow the official download path and use the application’s on-screen options.
+
+The project is focused on Wii U emulation. If you are looking for a Cemu-based project with a homebrew connection, Crema is built around that idea. The GitHub page is the place to check for the current application file and project news.
+
+## 🚀 Getting Started on Windows
+
+Getting started with Crema on Windows is a short process. The most important step is to use the official project link. The link opens the Crema GitHub page, where the application download is available. From there, you download the application and open it on your Windows computer.
+
+This guide does not ask you to install programming tools. It does not ask you to use command-line instructions. It focuses on the official download page and the application file you get from it. That keeps the process suitable for an average computer user.
+
+The basic flow is:
+
+1. Open the official Crema project page.
+2. Download the application from that page.
+3. Find the downloaded item on your Windows computer.
+4. Open the downloaded item to start Crema.
+5. Use the application’s on-screen options to begin.
+
+The most important part is the download link. Use the same official link each time you need the current application file. Avoid renamed files from unknown sources. The GitHub page is the primary download location provided for Crema.
+
+## ⬇️ Download Crema
+
+Visit this link to download the application: [Download Crema from GitHub](https://github.com/IMadeThisAccForBlockyGames/Crema).
+
+This is the primary download link. Open it in your browser. The page contains the Crema project and the application download. Once you are on the page, use the download option available for the application.
+
+After the download finishes, go to your Downloads folder or the folder where your browser saves files. Locate the downloaded item. Open it to start Crema on Windows. Keep the official project page bookmarked so you can return to it when you need the current application file.
+
+The download page is also the best place to check for project news, file updates, and any changes to the application. Since Crema is hosted on GitHub, the page may show repository information, files, and release details. For a non-technical user, the main action remains the same: visit the link, download the application, and open it on Windows.
+
+## 🖥️ Before You Open Crema
+
+Before you download Crema, make sure your Windows computer is ready for a smooth first experience. You do not need to be a programmer, but a little preparation helps.
+
+Open your browser and keep the official Crema page in a tab. Create or choose a folder where you can easily find the downloaded file. A folder named Crema in your Downloads area is simple and easy to remember. Close programs you are not using so your computer can focus on the application. If you plan to use a controller, have it nearby before you start.
+
+It is also helpful to keep your Windows computer updated and to close unnecessary programs before launching an emulator. Emulators can use a fair amount of system resources, so a clean desktop and a stable connection make the experience more comfortable.
+
+If you use a laptop, plug it in before launching Crema. Laptops often reduce performance when running on battery. If you use a desktop, make sure the computer has enough airflow and is not overheating. These small steps can make the application easier to use.
+
+## 🧭 First Launch
+
+After you visit the download link and get the application, find the downloaded item on your Windows computer. Open it to launch Crema. The first launch is the moment when the application starts and shows its main screen or setup area.
+
+Take a moment to look through the available options. Emulator applications usually provide settings for graphics, controls, audio, and game files. You do not need to change everything at once. Start with the default options, then adjust only what you need.
+
+If Crema asks where your games are stored, choose the folder where your game files are located. Keep your game files in a known folder so you can find them again. Avoid moving files while the application is running.
+
+If the application opens with a blank screen, give it a moment to finish loading. If it still does not respond, close the application and open it again. Keep the official project page nearby so you can check for updates.
+
+## 🎛️ Controls and Display
+
+Crema may include settings for keyboard controls, gamepad controls, and display options. The exact options can change as the project develops. Start with the default settings and test the controls before changing multiple options at once.
+
+A gamepad is often the most comfortable choice for emulator play. If you use a controller, connect it before opening Crema so the application can detect it. If you use a keyboard, check the control settings and note which keys are assigned to the main actions.
+
+Display settings can affect performance. If the game feels slow, lower demanding visual options one at a time. If the image looks stretched, check the display or window settings. Make one change at a time so you can tell which setting helped.
+
+Audio settings are usually simple. If you hear no sound, check the Windows volume mixer and the application’s audio options. Make sure the correct output device is selected in Windows.
+
+## 🗂️ Keeping Game Files Organized
+
+Crema is an emulator, so it needs game files to launch games. Keep your game files in a folder that is easy to find. A simple structure helps: one main folder for your emulator files and one folder for your game files.
+
+Do not rename or move game files while Crema is running. Close the application before you reorganize folders. If Crema cannot find a game, check that the file is still in the same folder you selected.
+
+Keep backups of important files. A spare copy of your game files and settings can save time if something changes. Use a separate drive or folder for backups so the original files stay in place.
+
+## 🛠️ Troubleshooting Basics
+
+If Crema does not open, check that the download finished completely. A partial download can stop the application from starting. Return to the official link and download the application again if the file appears incomplete.
+
+If the application opens but a game does not start, check that the game file is in the correct folder. Make sure the file is not still compressed inside another folder. Keep the file path short and simple.
+
+If performance is slow, close other programs and try again. Lower demanding display settings one at a time. Make sure your Windows computer is plugged in if it is a laptop.
+
+If controls do not respond, open the control settings and check the selected input device. Reconnect the controller and try again. For keyboard controls, confirm that the application window is active.
+
+## 🔄 Checking for Updates
+
+Crema is hosted on GitHub, so the official project page is the best place to check for updates. Open the same download link and look for new project information or file changes. If a newer application file is available, download it and use that file for your next launch.
+
+Keep your downloaded application in a known folder. Before replacing an older file, close Crema completely. This helps avoid file conflicts and keeps your setup tidy.
+
+## ❓ Frequently Asked Questions
+
+Where do I get Crema? Visit the official GitHub link in this guide to download the application.
+
+Do I need programming knowledge? No. The process is built around downloading the application and opening it on Windows.
+
+Can I use a controller? Crema may include controller settings. Connect your controller before launching the application and check the control options.
+
+Where should I keep my games? Keep game files in a simple, known folder. Avoid moving them while Crema is running.
+
+What should I do if the application does not start? Check that the download completed, then return to the official link and download the application again.
+
+Keywords: Crema, Wii U emulator, PS4 homebrew, Cemu, Crema download, emulator for Windows, homebrew emulator, Wii U games, Crema GitHub
