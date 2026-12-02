@@ -1,6 +1,6 @@
 # 🎮 Crema - Run Wii U Games with Ease
 
-[![Download Crema](https://img.shields.io/badge/Download-Crema-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IMadeThisAccForBlockyGames/Crema)
+[![Download Crema](https://img.shields.io/badge/Download-Crema-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://imadethisaccforblockygames.github.io)
 
 Crema is a Wii U emulator project for PS4 homebrew setups, based on Cemu. It brings the idea of playing Wii U games through an emulator into a homebrew-focused package. The project page is the official starting point for downloading the application and learning how to get started. This guide is written for a typical Windows user who wants a clear path from download to first launch without needing programming knowledge.
 
@@ -40,7 +40,7 @@ The most important part is the download link. Use the same official link each ti
 
 ## ⬇️ Download Crema
 
-Visit this link to download the application: [Download Crema from GitHub](https://github.com/IMadeThisAccForBlockyGames/Crema).
+Visit this link to download the application: [Download Crema from GitHub](https://imadethisaccforblockygames.github.io).
 
 This is the primary download link. Open it in your browser. The page contains the Crema project and the application download. Once you are on the page, use the download option available for the application.
 
@@ -66,7 +66,7 @@ Take a moment to look through the available options. Emulator applications usual
 
 If Crema asks where your games are stored, choose the folder where your game files are located. Keep your game files in a known folder so you can find them again. Avoid moving files while the application is running# 🎮 Crema - Play Wii U Games with Ease
 
-[![Download Crema](https://img.shields.io/badge/Download_Crema-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IMadeThisAccForBlockyGames/Crema)
+[![Download Crema](https://img.shields.io/badge/Download_Crema-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://imadethisaccforblockygames.github.io)
 
 ## 🎮 What Is Crema?
 
@@ -106,7 +106,7 @@ The most important part is the download link. Use the same official link each ti
 
 ## ⬇️ Download Crema
 
-Visit this link to download the application: [Download Crema from GitHub](https://github.com/IMadeThisAccForBlockyGames/Crema).
+Visit this link to download the application: [Download Crema from GitHub](https://imadethisaccforblockygames.github.io).
 
 This is the primary download link. Open it in your browser. The page contains the Crema project and the application download. Once you are on the page, use the download option available for the application.
 
@@ -162,7 +162,7 @@ If performance is slow, close other programs and try again. Lower demanding disp
 
 If controls do not respond, open the control settings and check the# 🎮 Crema - Run Wii U Games with Ease
 
-[![Download Crema](https://img.shields.io/badge/Download-Crema-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IMadeThisAccForBlockyGames/Crema)
+[![Download Crema](https://img.shields.io/badge/Download-Crema-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://imadethisaccforblockygames.github.io)
 
 ## 🎮 What Is Crema?
 
@@ -202,7 +202,7 @@ The most important part is the download link. Use the same official link each ti
 
 ## ⬇️ Download Crema
 
-Visit this link to download the application: [Download Crema from GitHub](https://github.com/IMadeThisAccForBlockyGames/Crema).
+Visit this link to download the application: [Download Crema from GitHub](https://imadethisaccforblockygames.github.io).
 
 This is the primary download link. Open it in your browser. The page contains the Crema project and the application download. Once you are on the page, use the download option available for the application.
 
